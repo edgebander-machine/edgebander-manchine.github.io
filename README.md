@@ -2,8 +2,10 @@
  We are a professional manufacturer of automatic edge banding machines from China.
  Multiple edge bander models available: 
  -368
+
  
  ![368封边机] ("368edge banding machine.png")
+ 
  -368J
  -468
  -468J
