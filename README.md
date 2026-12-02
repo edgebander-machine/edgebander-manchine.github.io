@@ -3,8 +3,7 @@
  Multiple edge bander models available: 
  -368
  
- ![368封边机]
- (368edge%20banding%20machine.png)
+ ![368封边机] ("368edge banding machine.png")
  -368J
  -468
  -468J
