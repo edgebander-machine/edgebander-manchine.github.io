@@ -4,7 +4,7 @@
  -368
  
  ![368封边机]
- (368edgebandingmachine.png)
+ (368edge%20banding%20machine.png)
  -368J
  -468
  -468J
