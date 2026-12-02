@@ -1,7 +1,7 @@
  # Woodworking Edge Banding Machine
  We are a professional manufacturer of automatic edge banding machines from China.
  Multiple edge bander models available: 368
-![ 368edge banding machine](368edge banding machine.png)
+![368封边机](368%20edge%20banding%20machine.png)
  , 368J, 468, 468J, 468JH, 468JDS, 668, 868JPS.
  Models marked "J" come with pre-milling. Double diamond pre-milling cutters remove saw marks, burrs and uneven edges after cutting, so the edge band fits the panel perfectly.
  Our factory supplies a full range of woodworking machinery, including various edge banders, CNC cutting machines and sliding table saws.
