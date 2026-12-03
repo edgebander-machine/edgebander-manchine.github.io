@@ -25,4 +25,4 @@
  Feel free to contact us for quotation, catalog and technical drawings.
 -368
 
- ![368封边机] (368edgebandingmachine.png)
+ ![368封边机] (368%20edge%20banding%20machine.png)
