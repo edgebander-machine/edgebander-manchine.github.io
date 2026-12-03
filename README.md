@@ -1,10 +1,6 @@
  # Woodworking Edge Banding Machine
  We are a professional manufacturer of automatic edge banding machines from China.
  Multiple edge bander models available: 
- -368
-
-  ![368封边机] (368edgebandingmachine.png)
- 
  -368J
  -468
  -468J
@@ -27,3 +23,6 @@
  Email: kxj200518@qq.com
  WhatsApp: +86 18339698688
  Feel free to contact us for quotation, catalog and technical drawings.
+-368
+
+ ![368封边机] (368edgebandingmachine.png)
